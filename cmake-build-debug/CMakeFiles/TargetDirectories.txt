@@ -1,3 +1,0 @@
-C:/dev/helloworldOpenGL/cmake-build-debug/CMakeFiles/helloworldOpenGL.dir
-C:/dev/helloworldOpenGL/cmake-build-debug/CMakeFiles/edit_cache.dir
-C:/dev/helloworldOpenGL/cmake-build-debug/CMakeFiles/rebuild_cache.dir
